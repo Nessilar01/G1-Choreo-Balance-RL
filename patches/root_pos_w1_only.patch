@@ -1,0 +1,13 @@
+diff --git a/mujoco_playground/tasks/whole_body/tracking/task.py b/mujoco_playground/tasks/whole_body/tracking/task.py
+index 7758726..7a4de03 100644
+--- a/mujoco_playground/tasks/whole_body/tracking/task.py
++++ b/mujoco_playground/tasks/whole_body/tracking/task.py
+@@ -227,7 +227,7 @@ def g1_env(
+       "motion_global_root_pos": config.Reward(
+           mdp.reward_motion_global_anchor_pos,
+           std=0.3,
+-          weight=0.5,
++          weight=1.0,
+       ),
+       "motion_global_root_ori": config.Reward(
+           mdp.reward_motion_global_anchor_ori,

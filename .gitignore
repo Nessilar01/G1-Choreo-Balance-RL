@@ -1,0 +1,13 @@
+# Never commit: LAFAN1-derived motions and trained checkpoints (CC BY-NC-ND 4.0)
+*.pt
+*.pth
+*.npz
+*.csv
+motions/
+logs/
+*.tar.gz
+share_for_friend*/
+# local noise
+.venv/
+__pycache__/
+*.log
