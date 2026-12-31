@@ -14,7 +14,7 @@ The policy on the real robot comes from the competition final (23-joint G1). It 
 
 ## Real robot runs (18 Dec 2026)
 
-Ten logged runs on a 23-joint Unitree G1 at 40 Hz. The first eight runs used a safety rope. We have no record of the safety setup for the last two. A full dance is 85.5 s.
+Ten logged runs on a 23-joint Unitree G1 at 40 Hz. We do not have a record of the safety setup for each run. A full dance is 85.5 s.
 
 | Policy | Full dance completed | Peak body rotation speed (rad/s) |
 |---|---|---|
