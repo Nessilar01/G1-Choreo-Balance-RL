@@ -2,6 +2,8 @@
 
 **1st Place, Robot Coding Competition @ Bangkok 2026** (MIT Media Lab and Bangkok Bank), team of two.
 
+![Team receiving the Robot Coding Competition Champion award](media/award.jpg)
+
 | Real Unitree G1 | On stage at the event |
 |---|---|
 | ![G1 moving on the real robot](media/g1_real_robot.gif) | ![Team preparing the G1 on stage](media/stage.jpg) |
