@@ -19,7 +19,7 @@ Ten logged runs on a 23-joint Unitree G1 at 40 Hz. The first eight runs used a s
 | Policy | Full dance completed | Peak body rotation speed (rad/s) |
 |---|---|---|
 | `r2zl` (highest score in simulation) | 3 of 5 | 6.6 to 8.5 |
-| `r2y` (almost no foot lift) | 4 of 5 | 2.9 to 4.4 |
+| `r2y` (almost no foot lift) | 4 of 5 | 3.0 to 4.5 |
 
 - The other three runs stopped early. The logs do not record why, and one of them was probably stopped by the operator.
 - This was not a controlled experiment. `r2y` was steadier, but it does not lift the foot as the reference motion does.
