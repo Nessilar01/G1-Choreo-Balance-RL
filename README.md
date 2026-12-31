@@ -48,6 +48,7 @@ Per-run table: [`final_round/runs_summary.csv`](final_round/runs_summary.csv), m
 | Foot-lift reward | yes | no |
 
 The delay values are shares of the simulated robots. One step of delay is 25 ms.
+About a third of the robots copied a Round 1 competition environment (`--tier_frac 0.35`), and those had no command delay.
 Each policy was trained in several stages, and these are the settings of the last stage, so one run with them does not reproduce the policy.
 The code needs the organizers' competition kit, which is not included. The reference motions, the trained models and the organizers' test values are not included either.
 
