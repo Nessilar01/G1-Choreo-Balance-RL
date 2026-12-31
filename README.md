@@ -49,6 +49,7 @@ Per-run table: [`final_round/runs_summary.csv`](final_round/runs_summary.csv), m
 
 The delay values are shares of the simulated robots. One step of delay is 25 ms.
 About a third of the robots copied a Round 1 competition environment (`--tier_frac 0.35`), and those had no command delay.
+The organizers sent our team these test settings as feedback after Round 1. The values themselves are not included here.
 Each policy was trained in several stages, and these are the settings of the last stage, so one run with them does not reproduce the policy.
 The code needs the organizers' competition kit, which is not included. The reference motions, the trained models and the organizers' test values are not included either.
 
