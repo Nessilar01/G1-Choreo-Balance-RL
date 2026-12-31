@@ -1,0 +1,21 @@
+diff --git a/R2/g1-local2/ROUND2.sha256 b/R2/g1-local2/ROUND2.sha256
+index fb105cb..4155b86 100644
+--- a/R2/g1-local2/ROUND2.sha256
++++ b/R2/g1-local2/ROUND2.sha256
+@@ -15 +15 @@ b180165484ec94748acd1ae12f5db2d51f39bee785713c62d565aca1773f2655  virtual_g1.py
+-6932b45f67921fa350025a0eeaf7f192e49ee12e26b41fa4efa83ea722178541  TEMPLE-ASSETS.sha256
++66f1bc1d47d56cc690950721e47c4132b41572aa982724765ea7f4fadf4e9391  TEMPLE-ASSETS.sha256
+diff --git a/R2/g1-local2/TEMPLE-ASSETS.sha256 b/R2/g1-local2/TEMPLE-ASSETS.sha256
+index 8d7c952..a3a7ce2 100644
+--- a/R2/g1-local2/TEMPLE-ASSETS.sha256
++++ b/R2/g1-local2/TEMPLE-ASSETS.sha256
+@@ -1 +1 @@
+-16afe6ab0f9003663bd7caa7cf9c6dca06064e70a8d65d11445fd8fb1234da5a  ../temple-17/Temple-R2/policy.onnx
++83e4fa29b088f10a8f38200ae8585b5d809eb8859e42f16da9da6a81692ab274  ../temple-17/Temple-R2/policy.onnx
+diff --git a/R2/organizer_policy.py b/R2/organizer_policy.py
+index b945f08..afcc7a7 100644
+--- a/R2/organizer_policy.py
++++ b/R2/organizer_policy.py
+@@ -4 +4 @@ import street_policy as policy
+-SHA256 = "f210436e00dd7e71cd399ff22461faaa6db39a499295aebfbcb0ab96a2709ad1"
++SHA256 = "83e4fa29b088f10a8f38200ae8585b5d809eb8859e42f16da9da6a81692ab274"

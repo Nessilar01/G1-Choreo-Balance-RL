@@ -26,6 +26,33 @@ Ten logged runs on a 23-joint Unitree G1 at 40 Hz. The first eight runs used a s
 - `r2zl` was trained on a reference motion that the team modified.
 - The policies ran through the public launcher [fjkrch/temple-r2-three-cycles](https://github.com/fjkrch/temple-r2-three-cycles), which is not our work.
 
+Per-run table: [`final_round/runs_summary.csv`](final_round/runs_summary.csv), made from the robot logs with
+[`final_round/summarize_real_runs.py`](final_round/summarize_real_runs.py). The raw logs are not included.
+
+## Final-round code
+
+[`final_round/`](final_round/) holds the training and test code of the team for the competition final, shared with the agreement of both members.
+
+- [`train_fast.py`](final_round/train_fast.py): PPO on MuJoCo Warp with a policy that adds a learned correction to the reference pose. It contains the rewards, the domain randomization and the ONNX export.
+- [`tools/`](final_round/tools/): `balance_ref.py` shifts the reference so that the body stays over the standing foot. The `r2_*.py` scripts test a policy under delay, sensor bias, start-pose errors and harder physics.
+- [`launcher_changes/`](final_round/launcher_changes/): our only changes to the public launcher, which are the model hashes.
+
+| Setting | `r2zl` | `r2y` |
+|---|---|---|
+| Parallel environments | 6,144 | 6,144 |
+| Control rate | 40 Hz | 40 Hz |
+| Command delay (`--delay`, `--delay2`) | 0.3, 0.2 | 0.3, 0.2 |
+| Sensor delay (`--obs_delay`, `--obs_delay2`) | 0.4, 0.2 | 0.4, 0.2 |
+| Randomization width (`--dr`) | 1.0 | 1.15 |
+| Reference motion | modified with `balance_ref.py` | not modified |
+| Foot-lift reward | yes | no |
+
+The delay values are shares of the simulated robots. One step of delay is 25 ms.
+About a third of the robots copied a Round 1 competition environment (`--tier_frac 0.35`), and those had no command delay.
+The organizers sent our team these test settings as feedback after Round 1. The values themselves are not included here.
+Each policy was trained in several stages, and these are the settings of the last stage, so one run with them does not reproduce the policy.
+The code needs the organizers' competition kit, which is not included. The reference motions, the trained models and the organizers' test values are not included either.
+
 ## Reward experiment (simulation)
 
 Balance recovery of a dancing Unitree G1 humanoid under external pushes.
@@ -42,7 +69,7 @@ We train whole-body motion-tracking policies with
 ## Scope
 
 This repository holds only what is **not** in the teammate's repository: the reward patches, the
-training command, TensorBoard curve readers, and our multi-variant, two-seed benchmark summary. The benchmark
+training command, TensorBoard curve readers, our multi-variant, two-seed benchmark summary, and the final-round code in `final_round/`. The benchmark
 code and the baseline results are in <https://github.com/Calllmeprin/G1_choreo_balance>.
 
 ## Reward variants
