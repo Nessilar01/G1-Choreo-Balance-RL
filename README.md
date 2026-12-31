@@ -25,7 +25,6 @@ Ten logged runs on a 23-joint Unitree G1 at 40 Hz. The first eight runs used a s
 - This was not a controlled experiment. `r2y` was steadier, but it does not lift the foot as the reference motion does.
 - `r2zl` was trained on a reference motion that the team modified.
 - The policies ran through the public launcher [fjkrch/temple-r2-three-cycles](https://github.com/fjkrch/temple-r2-three-cycles), which is not our work.
-- An AI coding assistant helped to write the training, export and test code.
 
 ## Reward experiment (simulation)
 
