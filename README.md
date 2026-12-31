@@ -1,5 +1,34 @@
 # G1 Choreo-Balance (RL)
 
+**1st Place, Robot Coding Competition @ Bangkok 2026** (MIT Media Lab and Bangkok Bank), team of two.
+
+![Team receiving the Robot Coding Competition Champion award](media/award.jpg)
+
+| Real Unitree G1 | On stage at the event |
+|---|---|
+| ![G1 moving on the real robot](media/g1_real_robot.gif) | ![Team preparing the G1 on stage](media/stage.jpg) |
+
+[Watch the clip](media/g1_real_robot.mp4). The robot is attached to a safety hoist.
+The policy on the real robot comes from the competition final (23-joint G1). It is not one of the walk and dance variants compared below.
+**All numbers are from simulation, except the table in the next section.**
+
+## Real robot runs (18 Dec 2026)
+
+Ten logged runs on a 23-joint Unitree G1 at 40 Hz. The first eight runs used a safety rope. We have no record of the safety setup for the last two. A full dance is 85.5 s.
+
+| Policy | Full dance completed | Peak body rotation speed (rad/s) |
+|---|---|---|
+| `r2zl` (highest score in simulation) | 3 of 5 | 6.6 to 8.5 |
+| `r2y` (almost no foot lift) | 4 of 5 | 2.9 to 4.4 |
+
+- The other three runs stopped early. The logs do not record why, and one of them was probably stopped by the operator.
+- This was not a controlled experiment. `r2y` was steadier, but it does not lift the foot as the reference motion does.
+- `r2zl` was trained on a reference motion that the team modified.
+- The policies ran through the public launcher [fjkrch/temple-r2-three-cycles](https://github.com/fjkrch/temple-r2-three-cycles), which is not our work.
+- An AI coding assistant helped to write the training, export and test code.
+
+## Reward experiment (simulation)
+
 Balance recovery of a dancing Unitree G1 humanoid under external pushes.
 We train whole-body motion-tracking policies with
 [MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground)
